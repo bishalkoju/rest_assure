@@ -1,0 +1,104 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Generated schema for Root",
+  "type": "object",
+  "properties": {
+    "statusCode": {
+      "type": "number"
+    },
+    "message": {
+      "type": "string"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "roles": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "createdAt": {
+                "type": "string"
+              },
+              "updatedAt": {
+                "type": "string"
+              },
+              "id": {
+                "type": "string"
+              },
+              "role": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              },
+              "description": {
+                "type": "string"
+              },
+              "scope": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "createdAt",
+              "updatedAt",
+              "id",
+              "role",
+              "name",
+              "description",
+              "scope"
+            ]
+          }
+        },
+        "token": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "isSuperAdmin": {
+          "type": "boolean"
+        },
+        "details": {
+          "type": "object",
+          "properties": {
+            "isKycVerified": {
+              "type": "boolean"
+            },
+            "needKyc": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "isKycVerified",
+            "needKyc"
+          ]
+        },
+        "isFromBooking": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "username",
+        "roles",
+        "token",
+        "status",
+        "isSuperAdmin",
+        "details",
+        "isFromBooking"
+      ]
+    }
+  },
+  "required": [
+    "statusCode",
+    "message",
+    "data"
+  ]
+}
